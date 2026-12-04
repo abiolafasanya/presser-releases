@@ -6,7 +6,7 @@ This repository only holds the desktop app installers. It has no source code.
 
 ## ⬇️ Download
 
-**👉 [presser-one.vercel.app/download](https://presser.syntaxwire.com/download)** picks the right file for your computer.
+**👉 [presser.syntaxwire.com/download](https://presser.syntaxwire.com/download)** picks the right file for your computer.
 
 Or choose a file from the [latest release](https://github.com/abiolafasanya/presser-releases/releases/latest):
 
