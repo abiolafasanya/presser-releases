@@ -18,7 +18,7 @@ Or choose a file from the [latest release](https://github.com/abiolafasanya/pres
 | Linux: Ubuntu, Debian, Mint | `Presser-<version>-amd64.deb` |
 | Linux: any distribution | `Presser-<version>-x86_64.AppImage` |
 
-Prefer not to install anything? [Open Presser in your browser](https://presser-one.vercel.app). It works offline too.
+Prefer not to install anything? [Open Presser in your browser](https://presser.syntaxwire.com). It works offline too.
 
 ## 🛠️ Installing
 
